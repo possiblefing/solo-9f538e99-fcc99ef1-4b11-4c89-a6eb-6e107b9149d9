@@ -84,3 +84,61 @@ summary { cursor: pointer; font-size: 13px; color: #334155; }
 .fwd-switch { font-size: 11px; padding: 1px 7px; border-radius: 999px; }
 .fwd-new { background: #dbeafe; color: #1e40af; }
 .fwd-old { background: #f1f5f9; color: #475569; }
+
+/* ===== 拓扑草稿编辑 / 应用确认（修复版） ===== */
+.editor-status {
+  border-radius: 6px; padding: 8px 12px; margin: 8px 0; font-size: 13px;
+  border: 1px solid #cbd5e1; background: #f8fafc; color: #334155;
+}
+.editor-status.ok { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.editor-status.warn { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+.editor-status.bad { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+.editor-status.info { background: #eff6ff; border-color: #93c5fd; color: #1e40af; }
+
+.chip-warn { background: #fef3c7; color: #92400e; }
+.row-del-btn {
+  padding: 3px 10px; font-size: 12px; border-radius: 5px;
+  background: #fff; border-color: #fca5a5; color: #b91c1c;
+}
+.row-del-btn:hover { background: #fef2f2; }
+#router-table td.row-state-cell { min-width: 118px; }
+#router-table td:last-child { white-space: nowrap; }
+
+.draft-verdict {
+  border-radius: 8px; padding: 12px 14px; margin: 10px 0; font-size: 13.5px;
+  border: 1px solid #cbd5e1; background: #f8fafc;
+}
+.draft-verdict.ok { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.draft-verdict.bad { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+.draft-verdict.info { background: #eff6ff; border-color: #93c5fd; color: #1e40af; }
+.draft-verdict .spinner {
+  display: inline-block; width: 13px; height: 13px; margin-right: 6px;
+  border: 2px solid currentColor; border-top-color: transparent; border-radius: 50%;
+  vertical-align: -2px; animation: drill-spin 0.8s linear infinite;
+}
+@keyframes drill-spin { to { transform: rotate(360deg); } }
+
+.mapping-block { margin: 10px 0; font-size: 13px; }
+.mapping-chips { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.mapping-chips .device-chip { font-size: 11.5px; }
+
+.draft-actions {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  margin: 14px 0 6px; padding-top: 12px; border-top: 1px dashed #cbd5e1;
+}
+button.ghost-btn {
+  background: #fff; border-color: #94a3b8; color: #334155;
+}
+button.ghost-btn:hover { background: #f1f5f9; }
+button:disabled.batch-confirm-btn { opacity: .5; cursor: not-allowed; }
+
+.draft-plan .plan-batch { margin: 8px 0; }
+.draft-diag { margin-top: 10px; }
+
+.dispatch-records { margin: 6px 0 10px; }
+.dispatch-records > summary { font-weight: 600; font-size: 13px; cursor: pointer; }
+.dispatch-table { font-size: 12.5px; margin: 6px 0; }
+.dispatch-table th, .dispatch-table td { padding: 4px 8px; }
+
+.fwd-table { font-size: 12.5px; }
+#draft-area h3 { font-size: 14px; margin: 14px 0 6px; }
